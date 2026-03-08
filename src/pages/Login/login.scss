@@ -1,0 +1,76 @@
+/* WhatsApp Web Inspired Login */
+$brand-color: #00a884;
+$bg-color: #d1d7db;
+$bg-card: #ffffff;
+$text-main: #111b21;
+$text-sub: #667781;
+
+.login-page {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: $bg-color;
+  background-image: linear-gradient(to bottom, #00a884 0%, #00a884 130px, #d1d7db 130px, #d1d7db 100%);
+  font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: $text-main;
+
+  .login-box {
+    background: $bg-card;
+    padding: 40px;
+    width: 380px;
+    border-radius: 4px;
+    box-shadow: 0 17px 50px 0 rgba(11, 20, 26, .19), 0 12px 15px 0 rgba(11, 20, 26, .24);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    h2 {
+      text-align: center;
+      color: #41525d;
+      font-weight: 300;
+      font-size: 28px;
+      margin-bottom: 24px;
+    }
+
+    input {
+      padding: 14px 16px;
+      border: 1px solid #d1d7db;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+
+      &:focus {
+        border-color: $brand-color;
+      }
+
+      &::placeholder {
+        color: #8696a0;
+      }
+    }
+
+    button {
+      padding: 14px;
+      background: $brand-color;
+      border: none;
+      border-radius: 24px;
+      color: white;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background-color 0.2s;
+
+      &:hover {
+        background: #008f6f;
+      }
+
+      &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+    }
+  }
+}
