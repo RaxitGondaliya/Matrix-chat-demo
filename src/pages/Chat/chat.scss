@@ -14,7 +14,8 @@ $brand-color: #00a884;
   display: flex;
   height: 100vh;
   width: 100vw;
-  background-color: #d1d7db; /* Outer background */
+  background-color: #d1d7db;
+  /* Outer background */
   overflow: hidden;
   font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   color: $text-main;
@@ -29,10 +30,13 @@ $brand-color: #00a884;
   border-right: 1px solid $border-color;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 
 .chat-sidebar-header {
   height: 60px;
+  min-height: 60px;
+  flex-shrink: 0;
   background: $bg-header;
   display: flex;
   align-items: center;
@@ -73,14 +77,16 @@ $brand-color: #00a884;
     display: flex;
     align-items: center;
     justify-content: center;
+
     &:hover {
-      background: rgba(0,0,0,0.05);
+      background: rgba(0, 0, 0, 0.05);
     }
   }
 }
 
 .chat-search {
   padding: 8px 12px;
+  flex-shrink: 0;
   background: $bg-panel;
   border-bottom: 1px solid $border-color;
   display: flex;
@@ -102,6 +108,7 @@ $brand-color: #00a884;
     border: none;
     font-size: 20px;
     cursor: pointer;
+
     &:disabled {
       opacity: 0.5;
       cursor: not-allowed;
@@ -117,8 +124,9 @@ $brand-color: #00a884;
   &::-webkit-scrollbar {
     width: 6px;
   }
+
   &::-webkit-scrollbar-thumb {
-    background: rgba(0,0,0,0.2);
+    background: rgba(0, 0, 0, 0.2);
   }
 
   .no-chats {
@@ -188,6 +196,7 @@ $brand-color: #00a884;
   flex: 1;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
   background: $bg-default;
   background-image: url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png');
   background-size: contain;
@@ -197,7 +206,7 @@ $brand-color: #00a884;
     background: #f0f2f5;
     justify-content: center;
     align-items: center;
-    
+
     .empty-message {
       text-align: center;
       max-width: 400px;
@@ -207,11 +216,13 @@ $brand-color: #00a884;
         font-size: 80px;
         margin-bottom: 24px;
       }
+
       h2 {
         font-weight: 300;
         font-size: 32px;
         margin-bottom: 16px;
       }
+
       p {
         font-size: 14px;
         line-height: 20px;
@@ -223,6 +234,8 @@ $brand-color: #00a884;
 
 .chat-main-header {
   height: 60px;
+  min-height: 60px;
+  flex-shrink: 0;
   background: $bg-header;
   display: flex;
   align-items: center;
@@ -247,6 +260,7 @@ $brand-color: #00a884;
       font-size: 16px;
       font-weight: 500;
     }
+
     .chat-main-status {
       font-size: 13px;
       color: $text-sub;
@@ -264,8 +278,9 @@ $brand-color: #00a884;
   &::-webkit-scrollbar {
     width: 6px;
   }
+
   &::-webkit-scrollbar-thumb {
-    background: rgba(0,0,0,0.2);
+    background: rgba(0, 0, 0, 0.2);
   }
 
   .load-more {
@@ -277,16 +292,17 @@ $brand-color: #00a884;
     font-size: 13px;
     color: $brand-color;
     cursor: pointer;
-    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
   }
 
   .message-wrapper {
     display: flex;
     margin-bottom: 8px;
     width: 100%;
-    
+
     &.message-in {
       justify-content: flex-start;
+
       .message {
         background: $msg-in;
         border-top-left-radius: 0;
@@ -295,6 +311,7 @@ $brand-color: #00a884;
 
     &.message-out {
       justify-content: flex-end;
+
       .message {
         background: $msg-out;
         border-top-right-radius: 0;
@@ -308,7 +325,7 @@ $brand-color: #00a884;
     max-width: 65%;
     display: inline-flex;
     flex-direction: column;
-    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
     position: relative;
     word-break: break-word;
 
@@ -332,6 +349,7 @@ $brand-color: #00a884;
 /* INPUT AREA */
 .chat-input-area {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   padding: 10px 16px;
   background: $bg-header;
@@ -374,7 +392,7 @@ $brand-color: #00a884;
       opacity: 0.5;
       cursor: not-allowed;
     }
-    
+
     &:not(:disabled) {
       color: $text-sub;
     }
